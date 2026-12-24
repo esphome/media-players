@@ -25,4 +25,4 @@ jobs:
     # draft release. On pull_request/workflow_dispatch it only builds.
     uses: esphome/workflows/.github/workflows/build-to-draft-release.yml@d15f17137d75eb3dd525f0d06ba531f93687bffc  # 2026.12.3
     with:
-      esphome-version: 2026.11.0
+      esphome-version: 2026.12.2
